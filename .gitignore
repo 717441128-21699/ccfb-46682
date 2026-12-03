@@ -16,3 +16,11 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# 运行产物（演练数据库、报告、CSV、日志）
+data/
+output/
+.pytest_cache/
+*.db
+*.db-wal
+*.db-shm

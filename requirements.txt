@@ -1,0 +1,6 @@
+# 放蜂场地预约后台服务依赖（当前环境已安装，版本为开发验证版本）
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.5
+httpx>=0.27          # 演练脚本通过 FastAPI TestClient 走完整 HTTP 链路
+pytest>=8.0          # 运行 tests/
